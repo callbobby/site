@@ -44,6 +44,17 @@ em { color: var(--red); }
 .menu { border-block: 1px solid var(--line); background: #f5ecd9; }
 .menu-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem,5vw,5rem); align-items: center; padding-block: clamp(2rem,3.8vw,3.4rem); }
 .menu-art img { mix-blend-mode: multiply; width: 100%; }
+.menu-inner { row-gap: 1.25rem; }
+.menu-viewer { grid-column: 1 / -1; }
+.menu-viewer summary { display: flex; align-items: center; gap: .75rem; width: fit-content; margin-inline: auto; padding: .65rem 1.15rem; min-height: 44px; border: 1px solid var(--red); border-radius: .3rem; color: var(--red); font-weight: 700; cursor: pointer; list-style: none; }
+.menu-viewer summary::-webkit-details-marker { display: none; }
+.menu-viewer summary::after { content: ''; width: .5em; height: .5em; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.1em) rotate(45deg); }
+.menu-viewer[open] summary::after { transform: translateY(.15em) rotate(225deg); }
+.menu-viewer summary:hover { background: var(--paper); }
+.menu-viewer summary:focus-visible { outline: 3px solid #236690; outline-offset: 4px; }
+.menu-viewer .when-open, .menu-viewer[open] .when-closed { display: none; }
+.menu-viewer[open] .when-open { display: inline; }
+.menu-viewer img { width: min(100%, 1200px); margin: 1.25rem auto 0; }
 h2 { font-size: clamp(2.35rem,3.6vw,3.5rem); letter-spacing: -.048em; }
 .drinks { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1.4rem; }
 .drinks > div { border-top: 1px solid #b6a78f; padding-top: .9rem; }
@@ -97,7 +108,7 @@ h2 { font-size: clamp(2.35rem,3.6vw,3.5rem); letter-spacing: -.048em; }
   :root { background: white; color: #241e19; font-size: 10pt; }
   body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .wrap { width: 100%; }
-  nav, .skip, .hero-cta, .download { display: none; }
+  nav, .skip, .hero-cta, .download, .menu-viewer { display: none; }
   .print-only { display: block; }
   .masthead { min-height: 14mm; gap: 5mm; }
   .brand img { width: 29mm; }
