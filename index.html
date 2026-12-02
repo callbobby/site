@@ -1,242 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Call Bobby | Animation boisson pour vos événements</title>
-    <meta
-      name="description"
-      content="Call Bobby propose l'animation d'un service de boisson pour vos événements en Occitanie : mariages, soirées privées et pool parties."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="hero">
-        <div class="container">
-          <nav class="topbar" aria-label="Navigation principale">
-            <a class="brand-mark" href="#top">
-              <img
-                class="brand-logo"
-                src="../logo-call-bobby.png"
-                alt="Logo Call Bobby"
-              />
-            </a>
-            <div class="topbar-actions">
-              <span class="topbar-note">Occitanie</span>
-              <a class="topbar-link" href="#contact">Contact</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f0">
+  <meta name="description" content="Call Bobby installe son bar mobile et sert cocktails et boissons sans alcool à vos invités dans l’Hérault et le Gard. Découvrez le comptoir, la carte et un exemple de prestation.">
+  <title>Call Bobby — Un bar à cocktails pour votre réception</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Call Bobby — Un bar à cocktails pour votre réception">
+  <meta property="og:description" content="Le comptoir, les cocktails et l’équipe pour les servir. Mariages, anniversaires et soirées d’entreprise dans l’Hérault et le Gard.">
+  <meta property="og:image" content="https://www.call-bobby.fr/assets/apercu-comptoir.jpg">
+  <meta property="og:image:alt" content="Le comptoir Call Bobby pendant une soirée.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#offre">Aller à l’offre</a>
+  <header class="masthead wrap">
+    <a class="brand" href="#top" aria-label="Call Bobby, accueil"><img src="assets/call-bobby.png" width="440" height="105" alt="Call Bobby"></a>
+    <p class="area">Hérault <span aria-hidden="true">·</span> Gard</p>
+    <nav aria-label="Navigation principale">
+      <a href="#carte">Les cocktails</a>
+      <a href="#offre">La prestation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="titre">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Bar mobile événementiel</p>
+        <h1 id="titre">Un bar à cocktails<br>pour votre <em>réception.</em></h1>
+        <p class="lead">On installe le comptoir et on sert vos invités. Vous profitez de la fête avec eux.</p>
+        <p class="occasions">Mariages, anniversaires et soirées d’entreprise dans l’Hérault et le Gard.</p>
+        <a class="cta hero-cta" href="https://wa.me/33612074257?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20devis%20pour%20le%20%5Bdate%5D%20%C3%A0%20%5Bcommune%5D%2C%20pour%20environ%20%5Bnombre%5D%20invit%C3%A9s.">Demander un devis sur WhatsApp</a>
+      </div>
+      <figure class="photo">
+        <img src="assets/comptoir-en-soiree.webp" width="1300" height="975" fetchpriority="high" alt="En pleine soirée, l’équipe sert les boissons derrière le comptoir Call Bobby.">
+        <figcaption>Le comptoir Call Bobby en soirée</figcaption>
+      </figure>
+    </section>
+
+    <section class="menu" id="carte" aria-labelledby="titre-carte">
+      <div class="menu-inner wrap">
+        <div class="menu-art">
+          <img src="assets/carte-cocktails.webp" width="760" height="389" alt="Illustration de la Bobby Colada et du Bahamas.">
+        </div>
+        <div class="menu-copy">
+          <h2 id="titre-carte">Un aperçu de la carte</h2>
+          <div class="drinks">
+            <div>
+              <p class="eyebrow">Au rhum blanc</p>
+              <h3>Bobby Colada</h3>
+              <p>Ananas et coco, avec une touche de vanille et de citron vert.</p>
             </div>
-          </nav>
-
-          <div class="hero-layout" id="top">
-            <div class="hero-copy">
-              <p class="eyebrow">Service mobile pour mariages, soirées privées et pool parties</p>
-              <h1>L'élégance d'un service de boisson pensé pour vos plus beaux moments</h1>
-              <p class="lead">
-                Nous imaginons une présence chaleureuse, fluide et clé en main
-                pour accompagner vos événements privés sans alourdir
-                l'organisation.
-              </p>
-
-              <div class="cta-group">
-                <a class="button button-primary" href="tel:0612074257">
-                  Contactez-nous pour votre événement
-                </a>
-                <a class="button button-secondary" href="mailto:bastien.binet@outlook.fr">
-                  Écrire à Call Bobby
-                </a>
-              </div>
-
-              <div class="hero-signals" aria-label="Points forts">
-                <span>Clé en main</span>
-                <span>Accessible</span>
-                <span>Ambiance chaleureuse</span>
-              </div>
-            </div>
-
-            <div class="hero-visual" aria-hidden="true">
-              <div class="visual-stage">
-                <div class="floating-card floating-card-top">
-                  <span class="card-kicker">Atmosphère</span>
-                  <strong>Un service qui fait partie du décor</strong>
-                </div>
-
-                <div class="showpiece">
-                  <div class="showpiece-gradient"></div>
-                  <div class="showpiece-orb orb-one"></div>
-                  <div class="showpiece-orb orb-two"></div>
-                  <div class="showpiece-ribbon">Call Bobby</div>
-                  <div class="showpiece-caption">
-                    <span>Modern hospitality</span>
-                    <span>Mobile bar mood</span>
-                  </div>
-                </div>
-
-                <div class="floating-card floating-card-bottom">
-                  <span class="card-kicker">Événements</span>
-                  <strong>Des instants soignés, sans surcharge logistique</strong>
-                </div>
-              </div>
+            <div>
+              <p class="eyebrow">Sans alcool</p>
+              <h3>Bahamas</h3>
+              <p>Mangue, banane et ananas, avec un trait de grenadine.</p>
             </div>
           </div>
         </div>
-      </header>
+      </div>
+    </section>
 
-      <main>
-        <section class="section intro-section">
-          <div class="container intro-grid">
-            <div class="intro-panel">
-              <p class="section-label">Présentation</p>
-              <h2>Recevoir avec style, sans porter seul toute l'organisation</h2>
-            </div>
+    <section class="offer wrap" id="offre" aria-labelledby="titre-offre">
+      <div class="offer-summary">
+        <p class="eyebrow"><span aria-hidden="true"></span> Exemple de prestation</p>
+        <h2 id="titre-offre">Une soirée pour<br><em>40 invités</em></h2>
+        <p class="price">800 <span>€</span></p>
+        <p class="quantities">4 heures de service <span aria-hidden="true">·</span> Environ 120 verres prévus</p>
+      </div>
+      <div class="details">
+        <h3>Ce que comprend ce forfait</h3>
+        <ul>
+          <li>Le comptoir installé sur votre lieu de réception</li>
+          <li>Deux personnes pour préparer et servir les boissons</li>
+          <li>Les ingrédients hors alcool et la carte imprimée</li>
+        </ul>
+        <p class="alcohol">Pour les cocktails alcoolisés, vous achetez et fournissez l’alcool.</p>
+        <div class="contacts" id="contact">
+          <a class="cta" href="https://wa.me/33612074257?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20devis%20pour%20le%20%5Bdate%5D%20%C3%A0%20%5Bcommune%5D%2C%20pour%20environ%20%5Bnombre%5D%20invit%C3%A9s.">Demander un devis sur WhatsApp</a>
+          <p>Ou par e-mail à <a href="mailto:contact@call-bobby.fr">contact@call-bobby.fr</a></p>
+          <p class="print-only">WhatsApp et téléphone au 06 12 07 42 57</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-            <div class="intro-text">
-              <p>
-                Call Bobby propose l'animation d'un service de boisson pour vos
-                événements avec une approche simple, soignée et facile à mettre
-                en place.
-              </p>
-              <p>
-                L'idée n'est pas seulement de servir des boissons, mais de créer
-                une présence qui accompagne l'ambiance de la fête et laisse plus
-                de place à vos invités.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section class="section editorial-band">
-          <div class="container">
-            <div class="band-grid">
-              <article class="event-card">
-                <span class="card-index">01</span>
-                <h3>Mariages</h3>
-                <p>
-                  Une animation boisson qui s'accorde à une journée élégante,
-                  festive et pleinement vécue.
-                </p>
-              </article>
-
-              <article class="event-card event-card-featured">
-                <div class="event-visual" aria-hidden="true">
-                  <div class="event-visual-sun"></div>
-                  <div class="event-visual-wave"></div>
-                  <div class="event-visual-wave second"></div>
-                </div>
-                <span class="card-index">02</span>
-                <h3>Soirées privées</h3>
-                <p>
-                  Une formule mobile et conviviale pour recevoir sans perdre du
-                  temps dans la logistique.
-                </p>
-              </article>
-
-              <article class="event-card">
-                <span class="card-index">03</span>
-                <h3>Pool parties</h3>
-                <p>
-                  Un esprit frais, solaire et détendu pour accompagner les
-                  moments d'été en Occitanie.
-                </p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section class="section benefits-section">
-          <div class="container benefits-layout">
-            <div class="benefits-copy">
-              <p class="section-label">Pourquoi Call Bobby ?</p>
-              <h2>Une proposition moderne, pensée pour des événements plus fluides</h2>
-              <p>
-                Nous mettons l'accent sur ce qui change vraiment l'expérience :
-                moins de charge pour l'hôte, plus de cohérence dans le service,
-                et une présence qui participe au style de l'événement.
-              </p>
-            </div>
-
-            <div class="benefits-stack">
-              <article class="benefit-card">
-                <h3>Formule clé en main</h3>
-                <p>
-                  Une base de prestation claire pour simplifier la préparation
-                  et le déroulement.
-                </p>
-              </article>
-
-              <article class="benefit-card">
-                <h3>Positionnement accessible</h3>
-                <p>
-                  Une animation boisson qui reste envisageable sans entrer dans
-                  les standards plus lourds de certains prestataires.
-                </p>
-              </article>
-
-              <article class="benefit-card">
-                <h3>Présence chaleureuse</h3>
-                <p>
-                  Une approche festive, proche des invités et adaptée aux
-                  moments de partage.
-                </p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section class="section process-section">
-          <div class="container process-grid">
-            <div class="process-visual" aria-hidden="true">
-              <div class="process-frame">
-                <div class="process-line"></div>
-                <div class="process-dot">01</div>
-                <div class="process-dot">02</div>
-                <div class="process-dot">03</div>
-              </div>
-            </div>
-
-            <div class="process-copy">
-              <p class="section-label">Comment ça se passe ?</p>
-              <h2>Un échange simple, puis une prestation adaptée à votre événement</h2>
-              <ol class="steps">
-                <li>Vous nous contactez pour présenter votre date, votre lieu et votre ambiance.</li>
-                <li>Nous échangeons sur le format idéal pour votre mariage, votre soirée privée ou votre pool party.</li>
-                <li>Nous vous proposons une prestation claire, pensée pour rester simple et agréable à organiser.</li>
-              </ol>
-            </div>
-          </div>
-        </section>
-
-        <section class="section contact-section" id="contact">
-          <div class="container contact-shell">
-            <div class="contact-copy">
-              <p class="section-label">Contact</p>
-              <h2>Parlons de votre événement</h2>
-              <p>
-                Une première conversation suffit pour voir si Call Bobby
-                correspond au ton, au format et à l'énergie que vous souhaitez
-                pour votre réception.
-              </p>
-            </div>
-
-            <div class="contact-card">
-              <a class="contact-link" href="tel:0612074257">
-                <span class="contact-label">Téléphone</span>
-                <strong>06 12 07 42 57</strong>
-              </a>
-              <a class="contact-link" href="mailto:bastien.binet@outlook.fr">
-                <span class="contact-label">Email</span>
-                <strong>bastien.binet@outlook.fr</strong>
-              </a>
-            </div>
-          </div>
-        </section>
-      </main>
-    </div>
-  </body>
+  <footer class="footer wrap">
+    <img src="assets/call-bobby.png" width="440" height="105" alt="Call Bobby">
+    <a class="download" href="fiche-call-bobby.pdf" download>Télécharger la fiche PDF</a>
+    <a class="print-only" href="https://www.call-bobby.fr/">www.call-bobby.fr</a>
+  </footer>
+</body>
 </html>
