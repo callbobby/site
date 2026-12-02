@@ -3,99 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff9f0">
+  <meta name="theme-color" content="#faf5e8">
   <meta name="description" content="Call Bobby installe son bar mobile et sert cocktails et boissons sans alcool à vos invités dans l’Hérault et le Gard. Découvrez le comptoir, la carte et un exemple de prestation.">
   <title>Call Bobby — Un bar à cocktails pour votre réception</title>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Call Bobby — Un bar à cocktails pour votre réception">
   <meta property="og:description" content="Le comptoir, les cocktails et l’équipe pour les servir. Mariages, anniversaires et soirées d’entreprise dans l’Hérault et le Gard.">
-  <meta property="og:image" content="https://www.call-bobby.fr/assets/apercu-comptoir.jpg">
+  <meta property="og:image" content="https://www.call-bobby.fr/assets/comptoir-en-soiree.webp">
   <meta property="og:image:alt" content="Le comptoir Call Bobby pendant une soirée.">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-  <a class="skip" href="#offre">Aller à l’offre</a>
-  <header class="masthead wrap">
-    <a class="brand" href="#top" aria-label="Call Bobby, accueil"><img src="assets/call-bobby.png" width="440" height="105" alt="Call Bobby"></a>
-    <p class="area">Hérault <span aria-hidden="true">·</span> Gard</p>
-    <nav aria-label="Navigation principale">
-      <a href="#carte">Les cocktails</a>
-      <a href="#offre">La prestation</a>
-    </nav>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Call Bobby, accueil"><img src="assets/call-bobby.png" width="440" height="105" alt="Call Bobby"></a>
+      <nav aria-label="Navigation principale">
+        <a href="#carte">Les cocktails</a>
+        <a href="#offre">La prestation</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main id="contenu">
     <section class="hero wrap" aria-labelledby="titre">
       <div class="hero-copy">
-        <p class="eyebrow"><span aria-hidden="true"></span> Bar mobile événementiel</p>
-        <h1 id="titre">Un bar à cocktails<br>pour votre <em>réception.</em></h1>
-        <p class="lead">On installe le comptoir et on sert vos invités. Vous profitez de la fête avec eux.</p>
-        <p class="occasions">Mariages, anniversaires et soirées d’entreprise dans l’Hérault et le Gard.</p>
+        <p class="eyebrow kicker"><span class="dot" aria-hidden="true"></span>Bar mobile événementiel</p>
+        <h1 id="titre"><span>Votre fête,</span> <em>notre bar.</em></h1>
+        <p class="lead">On installe le comptoir et on sert les cocktails. Vous profitez de vos invités.</p>
+        <p class="occasions">Mariages, anniversaires et soirées d’entreprise.</p>
         <a class="cta hero-cta" href="https://wa.me/33612074257?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20devis%20pour%20le%20%5Bdate%5D%20%C3%A0%20%5Bcommune%5D%2C%20pour%20environ%20%5Bnombre%5D%20invit%C3%A9s.">Demander un devis sur WhatsApp</a>
       </div>
-      <figure class="photo">
-        <img src="assets/comptoir-en-soiree.webp" width="1300" height="975" fetchpriority="high" alt="En pleine soirée, l’équipe sert les boissons derrière le comptoir Call Bobby.">
-        <figcaption>Le comptoir Call Bobby en soirée</figcaption>
+      <figure class="hero-figure">
+        <img class="party" src="assets/comptoir-en-soiree.webp" width="1264" height="848" fetchpriority="high" alt="L’équipe Call Bobby prépare les cocktails au comptoir pendant une soirée.">
+        <figcaption class="seal"><span>Hérault<br>&amp; Gard</span></figcaption>
       </figure>
     </section>
 
     <section class="menu" id="carte" aria-labelledby="titre-carte">
-      <div class="menu-inner wrap">
-        <div class="menu-art">
-          <img src="assets/carte-cocktails.webp" width="760" height="389" alt="Illustration de la Bobby Colada et du Bahamas.">
+      <div class="wrap menu-inner">
+        <div class="menu-intro">
+          <p class="eyebrow">Les cocktails</p>
+          <h2 id="titre-carte">À la carte.</h2>
+          <p class="intro-text">Deux recettes à découvrir, avec ou sans alcool.</p>
         </div>
-        <div class="menu-copy">
-          <h2 id="titre-carte">Un aperçu de la carte</h2>
-          <div class="drinks">
-            <div>
-              <p class="eyebrow">Au rhum blanc</p>
-              <h3>Bobby Colada</h3>
-              <p>Ananas et coco, avec une touche de vanille et de citron vert.</p>
-            </div>
-            <div>
-              <p class="eyebrow">Sans alcool</p>
-              <h3>Bahamas</h3>
-              <p>Mangue, banane et ananas, avec un trait de grenadine.</p>
-            </div>
-          </div>
-        </div>
+        <article class="drink">
+          <div class="drink-art colada"><img src="assets/bobby-colada.webp" width="380" height="389" alt=""></div>
+          <p class="tag">Au rhum blanc</p>
+          <h3>Bobby Colada</h3>
+          <p class="ingredients">Ananas et coco, avec une touche de vanille et de citron vert.</p>
+        </article>
+        <article class="drink">
+          <div class="drink-art bahamas"><img src="assets/bahamas.webp" width="380" height="389" alt=""></div>
+          <p class="tag">Sans alcool</p>
+          <h3>Bahamas</h3>
+          <p class="ingredients">Mangue, banane et ananas, avec un trait de grenadine.</p>
+        </article>
         <details class="menu-viewer">
-          <summary><span class="when-closed">Affiche un exemple de carte</span><span class="when-open">Masquer la carte</span></summary>
-          <img src="assets/menu.webp" width="1200" height="800" loading="lazy" alt="Carte Call Bobby des cocktails et des boissons sans alcool.">
+          <summary><span class="when-closed">Voir un exemple de carte</span><span class="when-open">Masquer la carte</span></summary>
+          <div class="expanded-menu"><a href="assets/menu.pdf" aria-label="Ouvrir la carte en PDF"><img src="assets/menu.webp" width="1200" height="800" loading="lazy" alt="Exemple de carte Call Bobby. Ouvrir le PDF pour lire les recettes en grand."></a></div>
         </details>
       </div>
     </section>
 
-    <section class="offer wrap" id="offre" aria-labelledby="titre-offre">
-      <div class="offer-summary">
-        <p class="eyebrow"><span aria-hidden="true"></span> Exemple de prestation</p>
-        <h2 id="titre-offre">Une soirée pour<br><em>40 invités</em></h2>
-        <p class="price">800 <span>€</span></p>
-        <p class="quantities">4 heures de service <span aria-hidden="true">·</span> Environ 120 verres prévus</p>
-      </div>
-      <div class="details">
-        <h3>Ce que comprend ce forfait</h3>
-        <ul>
-          <li>Le comptoir installé sur votre lieu de réception</li>
-          <li>Deux personnes pour préparer et servir les boissons</li>
-          <li>Les ingrédients hors alcool et la carte imprimée</li>
-        </ul>
-        <p class="alcohol">Pour les cocktails alcoolisés, vous achetez et fournissez l’alcool.</p>
-        <div class="contacts" id="contact">
-          <a class="cta" href="https://wa.me/33612074257?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20devis%20pour%20le%20%5Bdate%5D%20%C3%A0%20%5Bcommune%5D%2C%20pour%20environ%20%5Bnombre%5D%20invit%C3%A9s.">Demander un devis sur WhatsApp</a>
-          <p>Ou par e-mail à <a href="mailto:contact@call-bobby.fr">contact@call-bobby.fr</a></p>
-          <p class="print-only">WhatsApp et téléphone au 06 12 07 42 57</p>
+    <section class="offer" id="offre" aria-labelledby="titre-offre">
+      <div class="offer-inner wrap">
+        <div class="offer-summary">
+          <p class="eyebrow">Exemple de prestation</p>
+          <h2 id="titre-offre">Une soirée pour<br>40 invités.</h2>
+          <p class="price">800 €</p>
+          <p class="quantities">4 heures de service · Environ 120 verres prévus</p>
+        </div>
+        <div class="details">
+          <h3>Le forfait comprend</h3>
+          <ul>
+            <li>Le comptoir installé sur votre lieu de réception</li>
+            <li>Deux personnes pour préparer et servir les boissons</li>
+            <li>Les ingrédients hors alcool et la carte imprimée</li>
+          </ul>
+          <p class="alcohol">Pour les cocktails alcoolisés, vous achetez et fournissez l’alcool.</p>
+          <div class="contacts" id="contact">
+            <a class="cta" href="https://wa.me/33612074257?text=Bonjour%2C%20j%E2%80%99aimerais%20un%20devis%20pour%20le%20%5Bdate%5D%20%C3%A0%20%5Bcommune%5D%2C%20pour%20environ%20%5Bnombre%5D%20invit%C3%A9s.">Demander un devis sur WhatsApp</a>
+            <a class="email" href="mailto:contact@call-bobby.fr">contact@call-bobby.fr</a>
+            <p class="print-only">WhatsApp et téléphone au 06 12 07 42 57</p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer wrap">
-    <img src="assets/call-bobby.png" width="440" height="105" alt="Call Bobby">
+    <a class="brand" href="#top" aria-label="Call Bobby, retour en haut"><img src="assets/call-bobby.png" width="440" height="105" alt="Call Bobby"></a>
     <a class="download" href="fiche-call-bobby.pdf" download>Télécharger la fiche PDF</a>
-    <a class="print-only" href="https://www.call-bobby.fr/">www.call-bobby.fr</a>
+    <p class="print-only">www.call-bobby.fr</p>
   </footer>
 </body>
 </html>
